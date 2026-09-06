@@ -72,13 +72,6 @@
 
 ---
 
-### GitHub stats
-
-![Lam's GitHub stats](https://github-readme-stats.vercel.app/api?username=lnguyen24794&show_icons=true&theme=transparent&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lnguyen24794&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ### Let's connect
 
 - 🌐 Portfolio / work: [facebook.com/ntl2407z](https://www.facebook.com/ntl2407z/)
