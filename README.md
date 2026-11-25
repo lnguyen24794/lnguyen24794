@@ -1,83 +1,45 @@
-# Hi, I'm Nguyen Thanh Lam 👋
+# Nguyen Thanh Lam
 
-**Full Stack Developer** based in Da Nang / Quang Nam, Vietnam — building reliable web applications with **Laravel**, **Vue.js**, **Angular**, **Nuxt**, and **WordPress**.
+Team Leader / Full Stack Developer at [HT Plus Software](https://htplus.jp/), Da Nang, Vietnam.
 
----
+I have 8+ years in IT, building web systems with PHP/Laravel, Vue/Nuxt, React and Angular. At HT Plus I lead the teams on our production systems, interview candidates, train interns to fresher level, and have spoken at seminars at the University of Science and Technology – The University of Da Nang (Apr 2025, Oct 2026).
 
-### About me
+## How I work with AI
 
-- 💼 Full Stack Developer at **[HTPlus Software](https://htplus.jp/)**
-- 🧠 6+ years shipping production web apps across real estate, education, meetings, e-commerce, and WordPress sites
-- 🧩 Comfortable owning features end-to-end: API design, frontend UI, payments, cloud, and AI integrations
-- 📜 **PMP** — Project Management Professional certification
-- 🤝 Experienced with Agile / Scrum, Jira, Redmine, Slack, Bitbucket & Git
-- 🌱 Continuously learning and refining architecture, DX, and delivery quality
-- 📫 Reach me: [lnguyen24794@gmail.com](mailto:lnguyen24794@gmail.com)
+I use Claude Code across the whole delivery cycle, as a closed loop:
 
----
+- A subagent for each phase: Initiation & Planning, Requirement Analysis, System & UI/UX Design, Development, Testing (QA/QC), UAT & Deployment.
+- Project Skills and CLAUDE.md conventions so every phase follows the team's standards.
+- Model choice per task: lighter models for search and routine work, stronger ones for analysis, design and review, to keep token cost down.
 
-### Tech stack
+I also build AI features with the Gemini API (translation, poster generation) and automate business workflows with n8n.
 
-**Backend**  
-`PHP` · `Laravel` · `WordPress` · `Node.js` · `RESTful APIs` · `MySQL`
+## Stack
 
-**Frontend**  
-`Vue.js` · `Nuxt` · `Angular` · `JavaScript` · `HTML` · `CSS`
+- **Backend:** PHP, Laravel 9–12, Node.js, REST APIs, MySQL, PostgreSQL, Redis
+- **Frontend:** Vue 3, Nuxt 3, React 18, Angular, Vuetify, Pinia
+- **Infrastructure:** Docker, Dokploy, Nginx, AWS (S3, Lambda, API Gateway), GitHub Actions, GitLab CI
+- **Payments and integrations:** Stripe subscriptions and webhooks, Apple IAP, Google Play Billing, Firebase, Socket.io
+- **Project management:** PMP course (PMA, 2026), Agile/Scrum, Jira, Redmine
 
-**Cloud, payments & realtime**  
-`AWS` · `VPS` · `Cloudflare` · `Stripe` · `Firebase Realtime` · `Docker` · `Nginx` · `Redis`
+## Recent work
 
-**AI integrations**  
-`OpenAI` · `Gemini` · AI-assisted features & workflows
+| Project | What it is | Stack |
+| --- | --- | --- |
+| HTP Loyalty | SaaS loyalty platform: QR points, offers and reviews for shops, Stripe subscriptions | Laravel 12, React 18, Stripe, Gemini API, Docker, Dokploy |
+| HTPlus System | Internal HR and operations platform: attendance, leave, equipment, projects, approvals | Laravel 11, PostgreSQL, Vue 3, Vuetify 3, n8n |
+| Imatomi | Real-estate appraisal platform for the Japanese market, with map data and price estimation | Laravel 9, Nuxt 3, Python, AWS Lambda, S3 |
+| Real estate management (NAPA Global) | Property management for houses, apartments and office leases | Laravel, Vue, Nuxt, MySQL |
+| ABELON Meet (VinaSaver) | Online meeting and event platform | Laravel, Angular, MySQL |
 
-**Project management**  
-`PMP` · `Agile` · `Scrum` · `Jira` · `Redmine`
+## Side projects
 
----
+Company, product and e-commerce sites built and maintained outside office hours:
 
-### What I work on
+- Laravel: [youtubestore.vn](https://youtubestore.vn), [ttbgroup.vn](https://ttbgroup.vn) (Laravel 12, auto-deploy to Hostinger via GitHub Actions)
+- WordPress / WooCommerce: [anthomevn.vn](https://anthomevn.vn), [centralbuild.au](https://centralbuild.au), [evoplumbenergysaver.com](https://evoplumbenergysaver.com), [giaiphapmkt.com](https://giaiphapmkt.com)
 
-| Focus | Highlights |
-| --- | --- |
-| **APIs & integrations** | REST APIs, Stripe payments, third-party / e-commerce integrations |
-| **Full-stack products** | Laravel + Vue/Nuxt/Angular apps with responsive UI |
-| **WordPress** | Custom themes, business sites, Hostinger / VPS deployments |
-| **Cloud & performance** | AWS, Cloudflare, caching, Redis, query optimization |
-| **Realtime & AI** | Firebase Realtime, OpenAI / Gemini integrations |
-| **Quality & delivery** | Unit tests, PMP-aligned planning, maintainable code |
+## Contact
 
----
-
-### Selected experience
-
-- **Real estate management** — Laravel, Vue.js, Nuxt, MySQL  
-  Property operations platform (houses, apartments, office leases) with regional subsidiary workflows.
-- **ABELON Meet** — Laravel, Angular, MySQL  
-  Meeting/event platform (Google Meet–style) — management APIs, GUI, and client interactions.
-- **Writersperhour** — Laravel, MySQL  
-  Copywriting order platform with REST APIs and e-commerce integrations.
-- **Freelance sites** — Laravel, MySQL  
-  [youtubestore.vn](https://youtubestore.vn) · [socmedia.vn](https://socmedia.vn) · [ttbgroup.com.vn](https://ttbgroup.com.vn)
-
----
-
-### WordPress projects
-
-| Project | Description |
-| --- | --- |
-| **[EvoPlumb Energy Saver](https://evoplumbenergysaver.com/)** | Heat pump hot water & plumbing services site (Melbourne, Australia) |
-| **[HT Plus](https://htplus.jp/)** | Corporate site for HT Plus — offshore development & talent training |
-| **[BeeBikeHub](https://beebikehub.com/)** | Bike tours, rentals & workshop platform (Da Nang / Central Vietnam) |
-| **[Anthome VN](https://anthomevn.vn/)** | E-commerce for curtains, wallpapers, window films & home décor |
-
----
-
-### Let's connect
-
-- 🌐 Portfolio / work: [facebook.com/ntl2407z](https://www.facebook.com/ntl2407z/)
-- ✉️ Email: [lnguyen24794@gmail.com](mailto:lnguyen24794@gmail.com)
-- 📍 Da Nang, Vietnam · Open to interesting full-stack opportunities
-
----
-
-⭐️ From [lnguyen24794](https://github.com/lnguyen24794)
+- Email: [lnguyen24794@gmail.com](mailto:lnguyen24794@gmail.com)
+- Open to full-stack and team lead roles.
