@@ -2,7 +2,9 @@
 
 Team Leader / Full Stack Developer at [HT Plus Software](https://htplus.jp/), Da Nang, Vietnam.
 
-I have 8+ years in IT, building web systems with PHP/Laravel, Vue/Nuxt, React and Angular. At HT Plus I lead the teams on our production systems, interview candidates, train interns to fresher level, and have spoken at seminars at the University of Science and Technology – The University of Da Nang (Apr 2025, Oct 2026).
+I have 7+ years of software development experience, building web systems with PHP/Laravel, Vue/Nuxt, React and Angular. At HT Plus I lead the teams on our production systems, interview candidates, train interns to fresher level, and have spoken at seminars at the University of Science and Technology – The University of Da Nang (Apr 2025, Oct 2026).
+
+I work steadily, stay with a hard problem until it is solved, and like helping teammates. One example: I proposed connecting the office time-attendance device to our internal system, so timesheets are generated from check-in data and the back office no longer compiles them by hand.
 
 ## How I work with AI
 
@@ -42,4 +44,5 @@ Company, product and e-commerce sites built and maintained outside office hours:
 ## Contact
 
 - Email: [lnguyen24794@gmail.com](mailto:lnguyen24794@gmail.com)
+- LinkedIn: [linkedin.com/in/lamnguyen247](https://www.linkedin.com/in/lamnguyen247/)
 - Open to full-stack and team lead roles.
