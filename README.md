@@ -24,6 +24,18 @@ I also build AI features with the Gemini API (translation, poster generation) an
 - **Payments and integrations:** Stripe subscriptions and webhooks, Apple IAP, Google Play Billing, Firebase, Socket.io
 - **Project management:** PMP course (PMA, 2026), Agile/Scrum, Jira, Redmine
 
+## Architecture and design patterns
+
+Patterns I use in production Laravel code:
+
+- **Repository and Service layer:** data access in repositories, business rules in services, thin controllers.
+- **Strategy with Factory:** one strategy per billing provider (Stripe, Apple IAP, Google Play), OTP channel, request type or device type, resolved through a factory.
+- **Adapter:** SMS gateways (Twilio, AWS SNS, SpeedSMS, Zalo, LINE) behind a single sender interface.
+- **Template Method, Observer, Command:** abstract base strategies, model observers for change history and notifications, queued jobs for long-running work.
+- **Dependency Injection, Chain of Responsibility, Policy:** container bindings to interfaces, middleware pipelines, authorisation in policy classes.
+- **Null Object, Unit of Work, Idempotency:** log-only senders for test environments, transactions with row locks, idempotency keys on payments and webhooks.
+- **Also:** query filters and scopes, form requests and API resources, typed enums, domain exceptions, Redis cache-aside, SOLID and MVC.
+
 ## Recent work
 
 | Project | What it is | Stack |
@@ -40,6 +52,8 @@ Company, product and e-commerce sites built and maintained outside office hours:
 
 - Laravel: [youtubestore.vn](https://youtubestore.vn), [ttbgroup.vn](https://ttbgroup.vn) (Laravel 12, auto-deploy to Hostinger via GitHub Actions)
 - WordPress / WooCommerce: [anthomevn.vn](https://anthomevn.vn), [centralbuild.au](https://centralbuild.au), [evoplumbenergysaver.com](https://evoplumbenergysaver.com), [giaiphapmkt.com](https://giaiphapmkt.com)
+- FB Automations: a Python bot that scans Facebook groups for rental leads, reports them to Telegram and posts listings on command (Playwright, Telegram Bot API, Google Sheets).
+- Hot News: a WordPress news theme with a built-in affiliate manager (link management, timed pop-ups, click tracking).
 
 ## Contact
 
