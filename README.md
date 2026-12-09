@@ -18,7 +18,7 @@ I also build AI features with the Gemini API (translation, poster generation) an
 
 ## Stack
 
-- **Backend:** PHP, Laravel 9–12, Node.js, REST APIs, MySQL, PostgreSQL, Redis
+- **Backend:** PHP, Laravel 9–12, CodeIgniter, Node.js, REST APIs, MySQL, PostgreSQL, Redis
 - **Frontend:** Vue 3, Nuxt 3, React 18, Angular, Vuetify, Pinia
 - **Infrastructure:** Docker, Dokploy, Nginx, AWS (S3, Lambda, API Gateway), GitHub Actions, GitLab CI
 - **Payments and integrations:** Stripe subscriptions and webhooks, Apple IAP, Google Play Billing, Firebase, Socket.io
